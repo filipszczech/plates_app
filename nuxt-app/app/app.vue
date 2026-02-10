@@ -1,15 +1,6 @@
 <template>
     <v-app>
-        <v-app-bar
-            elevation="0"
-            color="surface"
-            class="border-b border-gray-200/60"
-            density="compact"
-        >
-        <v-app-bar-title class="font-semibold text-lg text-gray-800">
-            Plates
-        </v-app-bar-title>
-        </v-app-bar>
+        <TopBar />
         <v-main class="min-h-screen bg-gray-50/80">
             <NuxtLayout>
                 <NuxtPage />

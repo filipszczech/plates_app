@@ -17,6 +17,7 @@
     "vuetify-nuxt-module": "^0.19.5"
   },
   "devDependencies": {
+    "@iconify-json/mdi": "^1.2.3",
     "@nuxt/icon": "^2.2.1",
     "@nuxtjs/tailwindcss": "^6.14.0"
   }
